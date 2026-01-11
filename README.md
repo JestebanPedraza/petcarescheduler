@@ -1,7 +1,7 @@
 # Pet Care Scheduler
 
 ## Descripción
-Pet Care Scheduler es una aplicación Java diseñada para ayudar a los dueños de mascotas a gestionar las citas y el cuidado de sus animales. Permite a los usuarios programar citas, realizar un seguimiento de la información de sus mascotas y mantener un registro de los servicios prestados.
+Pet Care Scheduler es una aplicación Java diseñada para ayudar a las veterinarias o tiendas de mascotas a gestionar las citas y el cuidado de animales. Permite a los usuarios programar citas, realizar un seguimiento de la información de sus mascotas y mantener un registro de los servicios prestados.
 
 ## Características
 - Programación de citas para mascotas.
@@ -18,9 +18,3 @@ Pet Care Scheduler es una aplicación Java diseñada para ayudar a los dueños d
 
 ## Uso
 Inicia la aplicación y sigue las instrucciones en pantalla para gestionar las citas de tus mascotas.
-
-## Contribuciones
-Las contribuciones son bienvenidas. Por favor, abre un issue o envía un pull request.
-
-## Licencia
-Este proyecto está bajo la Licencia MIT.
